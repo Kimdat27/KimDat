@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_80d89bea9c08971cdea1901fbea21916 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_80d89bea9c08971cdea1901fbea21916" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_80d89bea9c08971cdea1901fbea21916 = L.map(
+                "map_80d89bea9c08971cdea1901fbea21916",
+                {
+                    center: [10.7610585, 106.6657831],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_eae66e956d275394723009dcef630a46 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_eae66e956d275394723009dcef630a46.addTo(map_80d89bea9c08971cdea1901fbea21916);
+        
+    
+            var marker_11d95a2dbee3fda88d7039b29f17927c = L.marker(
+                [10.7610585, 106.6657831],
+                {
+}
+            ).addTo(map_80d89bea9c08971cdea1901fbea21916);
+        
+    
+            var icon_56ecd0d8d92007d6c4a9d5849810c989 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_18a0677613bdcf959657abb3fa13d7df = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e19e6df10d97206ff88ce4551ee13e2a = $(`<div id="html_e19e6df10d97206ff88ce4551ee13e2a" style="width: 100.0%; height: 100.0%;">UEH cơ sở B</div>`)[0];
+                popup_18a0677613bdcf959657abb3fa13d7df.setContent(html_e19e6df10d97206ff88ce4551ee13e2a);
+            
+        
+
+        marker_11d95a2dbee3fda88d7039b29f17927c.bindPopup(popup_18a0677613bdcf959657abb3fa13d7df)
+        ;
+
+        
+    
+    
+            marker_11d95a2dbee3fda88d7039b29f17927c.bindTooltip(
+                `<div>
+                     Click vào
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_11d95a2dbee3fda88d7039b29f17927c.setIcon(icon_56ecd0d8d92007d6c4a9d5849810c989);
+            
+    
+            var marker_a2f1b68d7d46b17f4d46489b4627f29e = L.marker(
+                [10.7550078, 106.6679596],
+                {
+}
+            ).addTo(map_80d89bea9c08971cdea1901fbea21916);
+        
+    
+        var popup_aaec790a741c96882253224ff4d184ae = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_da9a62e229df0e18ae76b257aa14615d = $(`<div id="html_da9a62e229df0e18ae76b257aa14615d" style="width: 100.0%; height: 100.0%;">Bệnh viện Nguyễn Tri Phương</div>`)[0];
+                popup_aaec790a741c96882253224ff4d184ae.setContent(html_da9a62e229df0e18ae76b257aa14615d);
+            
+        
+
+        marker_a2f1b68d7d46b17f4d46489b4627f29e.bindPopup(popup_aaec790a741c96882253224ff4d184ae)
+        ;
+
+        
+    
+    
+            var marker_33b68222342bcfea9d9d935146ef401e = L.marker(
+                [10.7598698, 106.6663278],
+                {
+}
+            ).addTo(map_80d89bea9c08971cdea1901fbea21916);
+        
+    
+        var popup_665da51d80bac22f1b5ba5bebfd778f2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1e36869478400e5a0e90a26613a40f80 = $(`<div id="html_1e36869478400e5a0e90a26613a40f80" style="width: 100.0%; height: 100.0%;">Vòng xoay Nguyễn Tri Phương</div>`)[0];
+                popup_665da51d80bac22f1b5ba5bebfd778f2.setContent(html_1e36869478400e5a0e90a26613a40f80);
+            
+        
+
+        marker_33b68222342bcfea9d9d935146ef401e.bindPopup(popup_665da51d80bac22f1b5ba5bebfd778f2)
+        ;
+
+        
+    
+    
+            var marker_51c7049308064484d53079931b9c1f7d = L.marker(
+                [10.7569302, 106.6646537],
+                {
+}
+            ).addTo(map_80d89bea9c08971cdea1901fbea21916);
+        
+    
+        var popup_f5e77125e45669d9ab0649b732b4295e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9b49debc06504c1dcdfe353cab9c9b59 = $(`<div id="html_9b49debc06504c1dcdfe353cab9c9b59" style="width: 100.0%; height: 100.0%;">Nhà thờ thánh nữ Jeanne d'Arc</div>`)[0];
+                popup_f5e77125e45669d9ab0649b732b4295e.setContent(html_9b49debc06504c1dcdfe353cab9c9b59);
+            
+        
+
+        marker_51c7049308064484d53079931b9c1f7d.bindPopup(popup_f5e77125e45669d9ab0649b732b4295e)
+        ;
+
+        
+    
+    
+            var marker_7ee3d7f29b1c86ec7151ea07f35cb895 = L.marker(
+                [10.7564807, 106.6651499],
+                {
+}
+            ).addTo(map_80d89bea9c08971cdea1901fbea21916);
+        
+    
+        var popup_b5b6d878cf3045aaca6495f4b6dfcaf4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f23a43a94af4e61d79131aa1e238d958 = $(`<div id="html_f23a43a94af4e61d79131aa1e238d958" style="width: 100.0%; height: 100.0%;">Công viên Văn Lang</div>`)[0];
+                popup_b5b6d878cf3045aaca6495f4b6dfcaf4.setContent(html_f23a43a94af4e61d79131aa1e238d958);
+            
+        
+
+        marker_7ee3d7f29b1c86ec7151ea07f35cb895.bindPopup(popup_b5b6d878cf3045aaca6495f4b6dfcaf4)
+        ;
+
+        
+    
+    
+            var marker_a31aba8ca5d98b43da02a78c957539c5 = L.marker(
+                [10.7623879, 106.6677098],
+                {
+}
+            ).addTo(map_80d89bea9c08971cdea1901fbea21916);
+        
+    
+        var popup_41ced859311095b57c5eb375407a03e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8ca8854a9f220deb1c389cf067bf047e = $(`<div id="html_8ca8854a9f220deb1c389cf067bf047e" style="width: 100.0%; height: 100.0%;">Bệnh viện Hòa Hảo</div>`)[0];
+                popup_41ced859311095b57c5eb375407a03e8.setContent(html_8ca8854a9f220deb1c389cf067bf047e);
+            
+        
+
+        marker_a31aba8ca5d98b43da02a78c957539c5.bindPopup(popup_41ced859311095b57c5eb375407a03e8)
+        ;
+
+        
+    
+</script>
+</html>

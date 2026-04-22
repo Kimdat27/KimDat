@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_77f6f59088d4d6501831a5cf76d3731e {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_77f6f59088d4d6501831a5cf76d3731e" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_77f6f59088d4d6501831a5cf76d3731e = L.map(
+                "map_77f6f59088d4d6501831a5cf76d3731e",
+                {
+                    center: [10.7770348, 106.695488],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_59eefa904dac3d718c1ab1b630e2bebe = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_59eefa904dac3d718c1ab1b630e2bebe.addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+            var marker_df917d8eed5f2226e76dbc8caaec8809 = L.marker(
+                [10.7770348, 106.695488],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+            var icon_08c96e2d1ddf165959d15877fb523b1b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f82a199b2bfccfd18b93ef51d441cb72 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dc4e5021fcf6240e60e55f5e74d4994b = $(`<div id="html_dc4e5021fcf6240e60e55f5e74d4994b" style="width: 100.0%; height: 100.0%;">Independence Palce</div>`)[0];
+                popup_f82a199b2bfccfd18b93ef51d441cb72.setContent(html_dc4e5021fcf6240e60e55f5e74d4994b);
+            
+        
+
+        marker_df917d8eed5f2226e76dbc8caaec8809.bindPopup(popup_f82a199b2bfccfd18b93ef51d441cb72)
+        ;
+
+        
+    
+    
+                marker_df917d8eed5f2226e76dbc8caaec8809.setIcon(icon_08c96e2d1ddf165959d15877fb523b1b);
+            
+    
+            var marker_484d0bd9bbb0d1de06e6149fd06cc7d5 = L.marker(
+                [10.762528, 106.6701859],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_127feb07ab385209caaf497e0973283a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_37839025f611aa5cb0c25606ba12cae2 = $(`<div id="html_37839025f611aa5cb0c25606ba12cae2" style="width: 100.0%; height: 100.0%;">Hoa Hao Hospital, Ho Chi Minh City to Independence Palace: 3.20km</div>`)[0];
+                popup_127feb07ab385209caaf497e0973283a.setContent(html_37839025f611aa5cb0c25606ba12cae2);
+            
+        
+
+        marker_484d0bd9bbb0d1de06e6149fd06cc7d5.bindPopup(popup_127feb07ab385209caaf497e0973283a)
+        ;
+
+        
+    
+    
+            var marker_c9318cd0a8aeb13745c8ff6150934911 = L.marker(
+                [10.7531734, 106.6784356],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_31a72761998c7bbe9a9e99b17b2a0231 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cd34f7722332a24b9254fb96e303abe7 = $(`<div id="html_cd34f7722332a24b9254fb96e303abe7" style="width: 100.0%; height: 100.0%;">Nhiet Doi Hospital, Ho Chi Minh City to Independence Palace: 3.23km</div>`)[0];
+                popup_31a72761998c7bbe9a9e99b17b2a0231.setContent(html_cd34f7722332a24b9254fb96e303abe7);
+            
+        
+
+        marker_c9318cd0a8aeb13745c8ff6150934911.bindPopup(popup_31a72761998c7bbe9a9e99b17b2a0231)
+        ;
+
+        
+    
+    
+            var marker_111cdd2c25159d76777ddf785c663110 = L.marker(
+                [10.7744865, 106.6665778],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_0d60c4e1dc9ae71148ca0db4f241e7e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8fa341d95df4762cf805b51854366de2 = $(`<div id="html_8fa341d95df4762cf805b51854366de2" style="width: 100.0%; height: 100.0%;">115 Hospital, Ho Chi Minh City to Independence Palace: 3.17km</div>`)[0];
+                popup_0d60c4e1dc9ae71148ca0db4f241e7e1.setContent(html_8fa341d95df4762cf805b51854366de2);
+            
+        
+
+        marker_111cdd2c25159d76777ddf785c663110.bindPopup(popup_0d60c4e1dc9ae71148ca0db4f241e7e1)
+        ;
+
+        
+    
+    
+            var marker_c64a11209c3abcd4b9d6a5974d2dcb8b = L.marker(
+                [10.75552, 106.6701873],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_89f17579d8e94ffead16d0cd4e7651b7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7913c8adc0404123f50326341370c7cb = $(`<div id="html_7913c8adc0404123f50326341370c7cb" style="width: 100.0%; height: 100.0%;">Nguyen Tri Phuong Hospital, Ho Chi Minh City to Independence Palace: 3.65km</div>`)[0];
+                popup_89f17579d8e94ffead16d0cd4e7651b7.setContent(html_7913c8adc0404123f50326341370c7cb);
+            
+        
+
+        marker_c64a11209c3abcd4b9d6a5974d2dcb8b.bindPopup(popup_89f17579d8e94ffead16d0cd4e7651b7)
+        ;
+
+        
+    
+    
+            var marker_caeb2ed9ce4cf3decd27851f50e7464d = L.marker(
+                [10.7687267, 106.6858975],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_04e18d8fbae6c30da778dd5290670cf6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_19fadc0c356ca81ee33b79c997a95ea9 = $(`<div id="html_19fadc0c356ca81ee33b79c997a95ea9" style="width: 100.0%; height: 100.0%;">Tu Du Hospital, Ho Chi Minh City to Independence Palace: 1.39km</div>`)[0];
+                popup_04e18d8fbae6c30da778dd5290670cf6.setContent(html_19fadc0c356ca81ee33b79c997a95ea9);
+            
+        
+
+        marker_caeb2ed9ce4cf3decd27851f50e7464d.bindPopup(popup_04e18d8fbae6c30da778dd5290670cf6)
+        ;
+
+        
+    
+    
+            var marker_4d18c0d0bb4941786efefe80cef4d069 = L.marker(
+                [10.7566964, 106.6597263],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_059594042a9900b8a4ff0ba6b78e88ab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5003a0eaa3e1e8b2627ec2ef9e89c223 = $(`<div id="html_5003a0eaa3e1e8b2627ec2ef9e89c223" style="width: 100.0%; height: 100.0%;">Cho Ray Hospital, Ho Chi Minh City to Independence Palace: 4.51km</div>`)[0];
+                popup_059594042a9900b8a4ff0ba6b78e88ab.setContent(html_5003a0eaa3e1e8b2627ec2ef9e89c223);
+            
+        
+
+        marker_4d18c0d0bb4941786efefe80cef4d069.bindPopup(popup_059594042a9900b8a4ff0ba6b78e88ab)
+        ;
+
+        
+    
+    
+            var marker_a86dcfc42eccca821953c0d41e916b96 = L.marker(
+                [10.8024669, 106.6663091],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_7ef051916d74b29c3beed95b9f5c08ea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0a9716b35e8f20346cb241022836274c = $(`<div id="html_0a9716b35e8f20346cb241022836274c" style="width: 100.0%; height: 100.0%;">Tam Anh Hospital, Ho Chi Minh City to Independence Palace: 4.25km</div>`)[0];
+                popup_7ef051916d74b29c3beed95b9f5c08ea.setContent(html_0a9716b35e8f20346cb241022836274c);
+            
+        
+
+        marker_a86dcfc42eccca821953c0d41e916b96.bindPopup(popup_7ef051916d74b29c3beed95b9f5c08ea)
+        ;
+
+        
+    
+    
+            var marker_89af041728c2d181171ecb915dcba642 = L.marker(
+                [10.7561278, 106.6616627],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_e468e8f3e47d35eed735aa2e350dbc41 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c428ead52424cc1a0a24051b6c715b05 = $(`<div id="html_c428ead52424cc1a0a24051b6c715b05" style="width: 100.0%; height: 100.0%;">Hung Vuong Hospital, Ho Chi Minh City to Independence Palace: 4.36km</div>`)[0];
+                popup_e468e8f3e47d35eed735aa2e350dbc41.setContent(html_c428ead52424cc1a0a24051b6c715b05);
+            
+        
+
+        marker_89af041728c2d181171ecb915dcba642.bindPopup(popup_e468e8f3e47d35eed735aa2e350dbc41)
+        ;
+
+        
+    
+    
+            var marker_9c6a7eb1e11ff76c065b1a1cf5197a2e = L.marker(
+                [10.7578677, 106.6606401],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_9fc943413fb86720ac192f286908fc67 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5649690355b9226f387649ea1f553c81 = $(`<div id="html_5649690355b9226f387649ea1f553c81" style="width: 100.0%; height: 100.0%;">Trung Uong Hospital, Ho Chi Minh City to Independence Palace: 4.36km</div>`)[0];
+                popup_9fc943413fb86720ac192f286908fc67.setContent(html_5649690355b9226f387649ea1f553c81);
+            
+        
+
+        marker_9c6a7eb1e11ff76c065b1a1cf5197a2e.bindPopup(popup_9fc943413fb86720ac192f286908fc67)
+        ;
+
+        
+    
+    
+            var marker_6ecfe458484d62eb7d7216dee8b7de98 = L.marker(
+                [10.7589554, 106.6730492],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_14281624a117e166d88baf9ff605675d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ed731e4d4a067a13909504188e47219b = $(`<div id="html_ed731e4d4a067a13909504188e47219b" style="width: 100.0%; height: 100.0%;">30/4 Hospital, Ho Chi Minh City to Independence Palace: 3.17km</div>`)[0];
+                popup_14281624a117e166d88baf9ff605675d.setContent(html_ed731e4d4a067a13909504188e47219b);
+            
+        
+
+        marker_6ecfe458484d62eb7d7216dee8b7de98.bindPopup(popup_14281624a117e166d88baf9ff605675d)
+        ;
+
+        
+    
+    
+            var marker_3bd77e3be91d841586191125cf27cfbb = L.marker(
+                [10.7688907, 106.6704163],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_297e1d786fa7c8e47a53ba36238529f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aa0cc1b5e8318067ef7a86133e40d1be = $(`<div id="html_aa0cc1b5e8318067ef7a86133e40d1be" style="width: 100.0%; height: 100.0%;">Nhi dong 1 Hospital, Ho Chi Minh City to Independence Palace: 2.89km</div>`)[0];
+                popup_297e1d786fa7c8e47a53ba36238529f8.setContent(html_aa0cc1b5e8318067ef7a86133e40d1be);
+            
+        
+
+        marker_3bd77e3be91d841586191125cf27cfbb.bindPopup(popup_297e1d786fa7c8e47a53ba36238529f8)
+        ;
+
+        
+    
+    
+            var marker_afbac735672a0014914d5acb7bdb5866 = L.marker(
+                [10.7814918, 106.7028325],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_7debb684a5b5aae7812b13be07ab1506 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_94e7e6f05bf088d64f8c3864fa2a141e = $(`<div id="html_94e7e6f05bf088d64f8c3864fa2a141e" style="width: 100.0%; height: 100.0%;">Nhi dong 2 Hospital, Ho Chi Minh City to Independence Palace: 0.94km</div>`)[0];
+                popup_7debb684a5b5aae7812b13be07ab1506.setContent(html_94e7e6f05bf088d64f8c3864fa2a141e);
+            
+        
+
+        marker_afbac735672a0014914d5acb7bdb5866.bindPopup(popup_7debb684a5b5aae7812b13be07ab1506)
+        ;
+
+        
+    
+    
+            var marker_dd114f3737ad272cadf9ae6ec70742c7 = L.marker(
+                [10.7572119, 106.6650421],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_9f7dcf6e083099f64dea8be962351b31 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ca29c7beeff43efc981c0af235337878 = $(`<div id="html_ca29c7beeff43efc981c0af235337878" style="width: 100.0%; height: 100.0%;">Pham Ngoc Thach Hospital, Ho Chi Minh City to Independence Palace: 3.99km</div>`)[0];
+                popup_9f7dcf6e083099f64dea8be962351b31.setContent(html_ca29c7beeff43efc981c0af235337878);
+            
+        
+
+        marker_dd114f3737ad272cadf9ae6ec70742c7.bindPopup(popup_9f7dcf6e083099f64dea8be962351b31)
+        ;
+
+        
+    
+    
+            var marker_a9084a182c50d07be286d0f2b808a6d0 = L.marker(
+                [10.7552174, 106.6645696],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_9db491d8392ab7db2ccb69030f00f73b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_35b2f203e4b1761971d9a7c83782ed96 = $(`<div id="html_35b2f203e4b1761971d9a7c83782ed96" style="width: 100.0%; height: 100.0%;">Dai hoc y duoc Hospital, Ho Chi Minh City to Independence Palace: 4.15km</div>`)[0];
+                popup_9db491d8392ab7db2ccb69030f00f73b.setContent(html_35b2f203e4b1761971d9a7c83782ed96);
+            
+        
+
+        marker_a9084a182c50d07be286d0f2b808a6d0.bindPopup(popup_9db491d8392ab7db2ccb69030f00f73b)
+        ;
+
+        
+    
+    
+            var marker_d4508b632f4b8109136184f340b9424b = L.marker(
+                [10.8187508, 106.680586],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_85b4aec770a38ce2bb4a61caf2e4ee32 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b3db00afc21276995795a1289f68695e = $(`<div id="html_b3db00afc21276995795a1289f68695e" style="width: 100.0%; height: 100.0%;">175 Military Hospital, Ho Chi Minh City to Independence Palace: 4.89km</div>`)[0];
+                popup_85b4aec770a38ce2bb4a61caf2e4ee32.setContent(html_b3db00afc21276995795a1289f68695e);
+            
+        
+
+        marker_d4508b632f4b8109136184f340b9424b.bindPopup(popup_85b4aec770a38ce2bb4a61caf2e4ee32)
+        ;
+
+        
+    
+    
+            var marker_86e09dd6ae0a3a3e6980cd46b0ce98f0 = L.marker(
+                [11.1079412, 106.4861847],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_b05bc17a7166153141aaa99c647cf90f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_26aace2ec1da25a58b25ba4863deded1 = $(`<div id="html_26aace2ec1da25a58b25ba4863deded1" style="width: 100.0%; height: 100.0%;">An Binh, Ho Chi Minh City to Independence Palace: 43.16km</div>`)[0];
+                popup_b05bc17a7166153141aaa99c647cf90f.setContent(html_26aace2ec1da25a58b25ba4863deded1);
+            
+        
+
+        marker_86e09dd6ae0a3a3e6980cd46b0ce98f0.bindPopup(popup_b05bc17a7166153141aaa99c647cf90f)
+        ;
+
+        
+    
+    
+            var marker_524d6feeef7d75ce50d3b6eec1d944ff = L.marker(
+                [10.7887623, 106.6536665],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_4a87493290ce5adc9ca74bc48134e66c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e31e887cb7df066484c46bb660d1eef = $(`<div id="html_8e31e887cb7df066484c46bb660d1eef" style="width: 100.0%; height: 100.0%;">1A Hospital, Ho Chi Minh City to Independence Palace: 4.75km</div>`)[0];
+                popup_4a87493290ce5adc9ca74bc48134e66c.setContent(html_8e31e887cb7df066484c46bb660d1eef);
+            
+        
+
+        marker_524d6feeef7d75ce50d3b6eec1d944ff.bindPopup(popup_4a87493290ce5adc9ca74bc48134e66c)
+        ;
+
+        
+    
+    
+            var marker_15246b514ada8dc92a39ccadc34e21cf = L.marker(
+                [10.7344895, 106.7176396],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_36e8cbeb21add73c50edefe974982ba7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d2e4d237645941faa2b67b28f80f83e2 = $(`<div id="html_d2e4d237645941faa2b67b28f80f83e2" style="width: 100.0%; height: 100.0%;">Phuong Nam Hospital, Ho Chi Minh City to Independence Palace: 5.29km</div>`)[0];
+                popup_36e8cbeb21add73c50edefe974982ba7.setContent(html_d2e4d237645941faa2b67b28f80f83e2);
+            
+        
+
+        marker_15246b514ada8dc92a39ccadc34e21cf.bindPopup(popup_36e8cbeb21add73c50edefe974982ba7)
+        ;
+
+        
+    
+    
+            var marker_6747edb1e95cfe63fc4fd3d910d6c568 = L.marker(
+                [10.771122, 106.6598834],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_f98305b3d218ec76c79bf13d37966c47 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7f7912b6530a8c6ea99fc28ac03ae751 = $(`<div id="html_7f7912b6530a8c6ea99fc28ac03ae751" style="width: 100.0%; height: 100.0%;">Trung Vuong Hospital, Ho Chi Minh City to Independence Palace: 3.95km</div>`)[0];
+                popup_f98305b3d218ec76c79bf13d37966c47.setContent(html_7f7912b6530a8c6ea99fc28ac03ae751);
+            
+        
+
+        marker_6747edb1e95cfe63fc4fd3d910d6c568.bindPopup(popup_f98305b3d218ec76c79bf13d37966c47)
+        ;
+
+        
+    
+    
+            var marker_736e0461d5ba0fc5a103bef6c14ee862 = L.marker(
+                [10.747644, 106.6143869],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_de127f2ec036f33cfbe82688941189d3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9e199fe04ae25d7f8cae7398bc5b9b7c = $(`<div id="html_9e199fe04ae25d7f8cae7398bc5b9b7c" style="width: 100.0%; height: 100.0%;">Minh Anh Hospital, Ho Chi Minh City to Independence Palace: 9.45km</div>`)[0];
+                popup_de127f2ec036f33cfbe82688941189d3.setContent(html_9e199fe04ae25d7f8cae7398bc5b9b7c);
+            
+        
+
+        marker_736e0461d5ba0fc5a103bef6c14ee862.bindPopup(popup_de127f2ec036f33cfbe82688941189d3)
+        ;
+
+        
+    
+    
+            var marker_667b7af8abc5a0749b4decbd6f278caa = L.marker(
+                [10.7912742, 106.6784875],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_cd89d109e10e4dbcac277f85b98ee991 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8050354058e5c8be2c0da0fcff229993 = $(`<div id="html_8050354058e5c8be2c0da0fcff229993" style="width: 100.0%; height: 100.0%;">An Sinh Hospital, Ho Chi Minh City to Independence Palace: 2.44km</div>`)[0];
+                popup_cd89d109e10e4dbcac277f85b98ee991.setContent(html_8050354058e5c8be2c0da0fcff229993);
+            
+        
+
+        marker_667b7af8abc5a0749b4decbd6f278caa.bindPopup(popup_cd89d109e10e4dbcac277f85b98ee991)
+        ;
+
+        
+    
+    
+            var marker_37f20be80bb4261249342ecc22c47365 = L.marker(
+                [10.804164, 106.6941427],
+                {
+}
+            ).addTo(map_77f6f59088d4d6501831a5cf76d3731e);
+        
+    
+        var popup_a95eba3762ef033865bdc1b6092ed319 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_03d2975cddd3d2148655126c59c9385e = $(`<div id="html_03d2975cddd3d2148655126c59c9385e" style="width: 100.0%; height: 100.0%;">Gia Dinh Hospital, Ho Chi Minh City to Independence Palace: 3.00km</div>`)[0];
+                popup_a95eba3762ef033865bdc1b6092ed319.setContent(html_03d2975cddd3d2148655126c59c9385e);
+            
+        
+
+        marker_37f20be80bb4261249342ecc22c47365.bindPopup(popup_a95eba3762ef033865bdc1b6092ed319)
+        ;
+
+        
+    
+</script>
+</html>
